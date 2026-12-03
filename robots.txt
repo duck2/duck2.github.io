@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duck2.github.io/nanosm/sitemap.xml
